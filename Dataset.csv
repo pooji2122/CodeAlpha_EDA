@@ -1,0 +1,304 @@
+Order_ID,Order_Date,Order_Time,Item_Name,Category,Quantity,Unit_Price,Total_Amount,Payment_Method,Customer_Type,Order_Type
+CAF0001,2026-08-01,11:08,Veg Sandwich,Food,2,70,140,Card,Student,Dine-in
+CAF0002,2026-07-28,11:32,Tea,Beverage,1,15,15,Card,Student,Dine-in
+CAF0003,2026-08-05,08:48,Lemon Juice,Beverage,1,40,40,Cash,Visitor,Takeaway
+CAF0004,2026-10-06,13:06,Cold Coffee,Beverage,1,80,80,Cash,Visitor,Dine-in
+CAF0005,2026-10-12,08:46,Mango Shake,Beverage,2,90,180,UPI,Student,Takeaway
+CAF0006,2026-09-19,17:56,Chicken Sandwich,Food,1,120,120,UPI,Faculty,Dine-in
+CAF0007,2026-07-11,11:55,French Fries,Food,2,80,160,Cash,Visitor,Takeaway
+CAF0008,2026-08-15,11:42,Mango Shake,Beverage,1,90,90,UPI,Student,Dine-in
+CAF0009,2026-08-04,18:44,Veg Burger,Food,1,90,90,Card,Faculty,Takeaway
+CAF0010,2026-10-12,13:25,French Fries,Food,2,80,160,UPI,Student,Dine-in
+CAF0011,2026-08-20,18:29,Lemon Juice,Beverage,2,40,80,Cash,Staff,Dine-in
+CAF0012,2026-10-04,17:27,Chicken Sandwich,Food,1,120,120,Card,Visitor,Takeaway
+CAF0013,2026-07-12,08:55,Veg Burger,Food,1,90,90,Cash,Faculty,Dine-in
+CAF0014,2026-09-15,15:33,Coffee,Beverage,1,30,30,UPI,Student,Dine-in
+CAF0015,2026-08-25,10:29,Mango Shake,Beverage,1,90,90,Cash,Staff,Dine-in
+CAF0016,2026-09-03,17:12,Veg Pizza,Food,3,140,420,Cash,Staff,Dine-in
+CAF0017,2026-07-03,09:59,Chicken Burger,Food,1,130,130,UPI,Staff,Dine-in
+CAF0018,2026-10-30,09:05,French Fries,Food,3,80,240,,Visitor,Dine-in
+CAF0019,2026-10-30,16:10,Veg Burger,Food,2,90,180,UPI,Visitor,Dine-in
+CAF0020,2026-09-24,18:23,Veg Pizza,Food,1,140,140,UPI,Visitor,Dine-in
+CAF0021,2026-07-03,17:35,French Fries,Food,1,80,80,Cash,Faculty,Dine-in
+CAF0022,2026-10-24,08:55,Veg Sandwich,Food,1,70,70,UPI,Student,Dine-in
+CAF0023,2026-07-17,19:59,Mineral Water,Beverage,1,20,20,Card,Visitor,Dine-in
+CAF0024,2026-07-13,18:27,Milkshake,Beverage,1,100,100,UPI,Visitor,Takeaway
+CAF0025,2026-09-21,09:03,Tea,Beverage,2,15,30,UPI,Staff,Dine-in
+CAF0026,2026-08-27,10:27,French Fries,Food,1,80,80,Cash,Staff,Takeaway
+CAF0027,2026-10-19,16:06,Paneer Wrap,Food,1,110,110,Cash,Student,Dine-in
+CAF0028,2026-08-31,11:55,Veg Burger,Food,1,90,90,UPI,Student,Dine-in
+CAF0029,2026-08-03,15:18,Tea,Beverage,4,15,60,UPI,Visitor,Dine-in
+CAF0030,2026-07-08,17:47,Veg Pizza,Food,1,140,140,Card,Student,Takeaway
+CAF0031,2026-09-03,16:10,Veg Sandwich,Food,2,70,140,Cash,Student,Dine-in
+CAF0032,2026-10-19,11:25,Chicken Burger,Food,1,130,130,Cash,Faculty,Dine-in
+CAF0033,2026-09-11,16:20,Samosa,Food,2,25,50,UPI,Faculty,Takeaway
+CAF0034,2026-09-24,18:19,Veg Pizza,Food,1,140,140,UPI,Staff,Dine-in
+CAF0035,2026-09-11,09:04,Veg Puff,Food,2,30,60,Card,Faculty,Takeaway
+CAF0036,2026-10-21,11:23,Pasta,Food,3,130,390,UPI,Faculty,Takeaway
+CAF0037,2026-09-09,12:59,Tea,Beverage,2,15,30,Card,Student,Dine-in
+CAF0038,2026-10-04,16:09,Coffee,Beverage,3,30,90,UPI,Staff,Dine-in
+CAF0039,2026-10-18,12:32,Lemon Juice,Beverage,2,40,80,UPI,Staff,Dine-in
+CAF0040,2026-07-06,08:21,Samosa,Food,2,25,50,Cash,Staff,Dine-in
+CAF0041,2026-07-15,09:56,Milkshake,Beverage,2,100,200,Card,Faculty,Dine-in
+CAF0042,2026-07-06,12:23,Cold Coffee,Beverage,1,80,80,Cash,Staff,Dine-in
+CAF0043,2026-09-10,14:39,Paneer Wrap,Food,1,110,110,Card,Faculty,Dine-in
+CAF0044,2026-07-04,10:47,Veg Burger,Food,3,90,270,UPI,Visitor,Dine-in
+CAF0045,2026-07-14,14:55,Cold Coffee,Beverage,2,80,160,Cash,Visitor,Dine-in
+CAF0046,2026-10-14,11:14,Veg Puff,Food,1,30,30,Cash,Faculty,Takeaway
+CAF0047,2026-10-07,12:22,Fresh Lime Soda,Beverage,3,50,150,Card,Visitor,Takeaway
+CAF0048,2026-08-03,10:37,Paneer Wrap,Food,3,110,330,UPI,Student,Dine-in
+CAF0049,2026-08-10,14:38,Mango Shake,Beverage,2,90,180,Card,Student,Takeaway
+CAF0050,2026-08-25,08:33,Veg Pizza,Food,1,140,140,Card,Faculty,Takeaway
+CAF0051,2026-10-26,13:39,Coffee,Beverage,3,30,90,UPI,Student,Takeaway
+CAF0052,2026-09-28,12:35,Milkshake,Beverage,1,100,100,Cash,Faculty,Takeaway
+CAF0053,2026-08-08,14:35,Cold Coffee,Beverage,2,80,160,Cash,Staff,Takeaway
+CAF0054,2026-09-16,18:20,Samosa,Food,2,25,50,UPI,Visitor,Takeaway
+CAF0055,2026-10-24,19:10,Chicken Sandwich,Food,1,120,120,Card,Student,Takeaway
+CAF0056,2026-10-05,11:43,Coffee,Beverage,2,30,60,UPI,Faculty,Dine-in
+CAF0057,2026-08-30,17:54,Veg Sandwich,Food,1,70,70,Cash,Visitor,Takeaway
+CAF0058,2026-08-01,10:41,Samosa,Food,1,25,25,Card,Student,Dine-in
+CAF0059,2026-09-28,16:29,Lemon Juice,Beverage,1,40,40,Cash,Faculty,Dine-in
+CAF0060,2026-09-24,16:35,Cold Coffee,Beverage,2,80,160,Card,Staff,Takeaway
+CAF0061,2026-10-04,15:28,Mineral Water,Beverage,3,20,60,UPI,Faculty,Takeaway
+CAF0062,2026-07-10,19:18,Lemon Juice,Beverage,1,40,40,Cash,Staff,Takeaway
+CAF0063,2026-07-30,14:44,Coffee,Beverage,1,30,30,Cash,Faculty,Dine-in
+CAF0064,2026-08-29,14:03,Milkshake,Beverage,1,100,100,Cash,Visitor,Takeaway
+CAF0065,2026-07-01,13:19,Chicken Burger,Food,1,130,130,UPI,Visitor,Dine-in
+CAF0066,2026-09-01,08:24,Lemon Juice,Beverage,1,40,40,UPI,Visitor,Dine-in
+CAF0067,2026-09-07,08:58,Cold Coffee,Beverage,4,80,320,UPI,Student,Dine-in
+CAF0068,2026-07-24,08:16,Cold Coffee,Beverage,3,80,240,UPI,Staff,Dine-in
+CAF0069,2026-10-21,14:17,Mango Shake,Beverage,1,90,90,UPI,Staff,Dine-in
+CAF0070,2026-07-07,13:14,Tea,Beverage,2,15,30,Card,Student,Dine-in
+CAF0071,2026-07-03,17:09,French Fries,Food,1,80,80,Cash,Faculty,Takeaway
+CAF0072,2026-08-29,19:16,Chicken Burger,Food,3,130,390,UPI,Faculty,Dine-in
+CAF0073,2026-07-04,12:36,Veg Pizza,Food,1,140,140,Card,Visitor,Takeaway
+CAF0074,2026-10-15,18:15,Paneer Wrap,Food,2,110,220,Cash,Staff,Dine-in
+CAF0075,2026-09-23,13:04,Pasta,Food,1,130,130,Card,Staff,Dine-in
+CAF0076,2026-08-16,18:57,Mineral Water,Beverage,1,20,20,UPI,Faculty,Takeaway
+CAF0077,2026-08-04,17:51,Chicken Sandwich,Food,4,120,480,Card,Visitor,Takeaway
+CAF0078,2026-08-01,09:17,Fresh Lime Soda,Beverage,1,50,50,UPI,Faculty,Takeaway
+CAF0079,2026-10-17,13:11,Mango Shake,Beverage,1,90,90,UPI,Faculty,Takeaway
+CAF0080,2026-09-15,19:56,Mango Shake,Beverage,1,90,90,UPI,Student,Dine-in
+CAF0081,2026-09-01,16:48,French Fries,Food,2,80,160,Cash,Visitor,Takeaway
+CAF0082,2026-07-29,14:44,Tea,Beverage,1,15,15,Cash,Staff,Takeaway
+CAF0083,2026-10-04,16:21,Mango Shake,Beverage,1,90,90,UPI,Visitor,Takeaway
+CAF0084,2026-10-01,11:20,Fresh Lime Soda,Beverage,1,50,50,Cash,Faculty,Dine-in
+CAF0085,2026-09-14,16:38,Veg Puff,Food,1,30,30,UPI,,Dine-in
+CAF0086,2026-08-08,08:45,Lemon Juice,Beverage,1,40,40,Card,Faculty,Takeaway
+CAF0087,2026-09-28,10:40,Veg Sandwich,Food,2,70,140,UPI,Student,Dine-in
+CAF0088,2026-08-13,10:03,Mineral Water,Beverage,1,20,20,UPI,Visitor,Dine-in
+CAF0089,2026-09-12,18:43,Samosa,Food,1,25,25,Cash,Faculty,Dine-in
+CAF0090,2026-07-16,16:48,Coffee,Beverage,4,30,120,UPI,Faculty,Takeaway
+CAF0091,2026-09-14,14:19,Mineral Water,Beverage,1,20,20,Card,Student,Dine-in
+CAF0092,2026-07-11,10:15,French Fries,Food,1,80,80,Cash,Student,Dine-in
+CAF0093,2026-09-15,15:18,Samosa,Food,1,25,25,Cash,Faculty,Takeaway
+CAF0094,2026-07-30,12:50,Mineral Water,Beverage,1,20,20,Card,Faculty,Takeaway
+CAF0095,2026-07-20,12:52,Chicken Sandwich,Food,1,120,120,Cash,Student,Dine-in
+CAF0096,2026-10-14,17:58,Veg Pizza,Food,2,140,280,UPI,Visitor,Dine-in
+CAF0097,2026-10-29,12:32,Fresh Lime Soda,Beverage,2,50,100,Card,Visitor,Takeaway
+CAF0098,2026-08-25,19:20,Chicken Burger,Food,1,130,130,Card,Staff,Dine-in
+CAF0099,2026-10-16,17:37,French Fries,Food,4,80,320,Cash,Staff,Dine-in
+CAF0100,2026-08-26,12:11,Veg Puff,Food,1,30,30,Card,Visitor,Takeaway
+CAF0101,2026-08-12,13:42,Veg Puff,Food,1,30,30,Cash,Faculty,Takeaway
+CAF0102,2026-10-29,14:52,Mineral Water,Beverage,1,20,20,Card,Student,Takeaway
+CAF0103,2026-07-15,14:55,Pasta,Food,1,130,130,Card,Student,Takeaway
+CAF0104,2026-08-16,17:48,Tea,Beverage,1,15,15,UPI,Visitor,Dine-in
+CAF0105,2026-10-27,12:28,Veg Pizza,Food,1,140,140,Card,Visitor,Dine-in
+CAF0106,2026-09-29,10:19,Chicken Burger,Food,2,130,260,Card,Student,Takeaway
+CAF0107,2026-10-25,09:29,French Fries,Food,4,80,320,Cash,Faculty,Takeaway
+CAF0108,2026-08-31,15:15,Fresh Lime Soda,Beverage,1,50,50,UPI,Faculty,Takeaway
+CAF0109,2026-10-21,10:55,Chicken Burger,Food,1,130,130,Cash,Staff,Takeaway
+CAF0110,2026-08-06,19:19,Fresh Lime Soda,Beverage,2,50,100,Card,Visitor,Dine-in
+CAF0111,2026-09-09,16:24,Mineral Water,Beverage,1,20,20,UPI,Staff,Dine-in
+CAF0112,2026-10-18,14:02,Chicken Burger,Food,1,130,130,UPI,Visitor,Takeaway
+CAF0113,2026-07-05,10:32,Cold Coffee,Beverage,1,80,80,Card,Staff,Dine-in
+CAF0114,2026-08-28,08:46,Coffee,Beverage,1,30,30,Cash,Visitor,Dine-in
+CAF0115,2026-08-03,13:39,Veg Puff,Food,2,30,60,Card,Visitor,Dine-in
+CAF0116,2026-09-19,19:56,Milkshake,Beverage,4,100,400,UPI,Student,Dine-in
+CAF0117,2026-10-04,09:27,Veg Pizza,Food,4,140,560,Cash,Student,Takeaway
+CAF0118,2026-07-06,13:50,Veg Pizza,Food,3,140,420,Cash,Staff,Takeaway
+CAF0119,2026-09-06,14:36,Milkshake,Beverage,1,100,100,Card,Faculty,Dine-in
+CAF0120,2026-08-18,17:43,Paneer Wrap,Food,2,110,220,Cash,Visitor,Dine-in
+CAF0121,2026-08-28,12:42,Veg Puff,Food,2,30,60,Cash,Visitor,Takeaway
+CAF0122,2026-08-14,17:19,Paneer Wrap,Food,1,110,110,Card,Visitor,Takeaway
+CAF0123,2026-08-19,15:06,Fresh Lime Soda,Beverage,1,50,50,Cash,Visitor,Takeaway
+CAF0124,2026-10-15,18:25,Fresh Lime Soda,Beverage,1,50,50,UPI,Student,Dine-in
+CAF0125,2026-07-30,17:51,Fresh Lime Soda,Beverage,2,50,100,UPI,Faculty,Dine-in
+CAF0126,2026-10-24,18:41,Cold Coffee,Beverage,2,80,160,Cash,Staff,Takeaway
+CAF0127,2026-07-17,09:58,Chicken Burger,Food,1,130,130,UPI,Staff,Takeaway
+CAF0128,2026-09-08,13:33,French Fries,Food,1,80,80,Card,Staff,Dine-in
+CAF0129,2026-08-07,19:55,Mineral Water,Beverage,4,20,80,UPI,Student,Takeaway
+CAF0130,2026-07-29,18:46,Veg Burger,Food,2,90,180,Card,Visitor,Takeaway
+CAF0131,2026-09-07,09:29,Samosa,Food,1,25,25,UPI,Staff,Takeaway
+CAF0132,2026-08-30,08:39,Coffee,Beverage,2,30,60,Card,Staff,Dine-in
+CAF0133,2026-08-08,18:26,Veg Puff,Food,3,30,90,Cash,Faculty,Dine-in
+CAF0134,2026-07-15,09:15,Veg Pizza,Food,4,140,560,Card,Faculty,Takeaway
+CAF0135,2026-10-04,19:34,Mango Shake,Beverage,2,90,180,UPI,Faculty,Takeaway
+CAF0136,2026-10-29,12:02,Veg Puff,Food,2,30,60,Card,Staff,Dine-in
+CAF0137,2026-10-18,13:06,Mineral Water,Beverage,4,20,80,Card,Staff,Takeaway
+CAF0138,2026-07-16,15:05,Samosa,Food,1,25,25,Card,Faculty,Dine-in
+CAF0139,2026-07-17,17:13,Pasta,Food,1,130,130,Cash,Faculty,Dine-in
+CAF0140,2026-10-09,17:00,Pasta,Food,2,130,260,UPI,Faculty,Dine-in
+CAF0141,2026-10-19,08:08,Cold Coffee,Beverage,1,80,80,Cash,Staff,Dine-in
+CAF0142,2026-07-07,10:47,Tea,Beverage,1,15,15,UPI,Student,Dine-in
+CAF0143,2026-09-04,17:06,Mineral Water,Beverage,2,20,40,UPI,Faculty,Dine-in
+CAF0144,2026-07-04,08:30,Mineral Water,Beverage,2,20,40,UPI,Visitor,Dine-in
+CAF0145,2026-07-11,13:38,Mineral Water,Beverage,1,20,20,Cash,Student,Dine-in
+CAF0146,2026-09-15,16:18,Mango Shake,Beverage,1,90,90,UPI,Visitor,Dine-in
+CAF0147,2026-07-28,14:28,Chicken Sandwich,Food,2,120,240,Cash,Visitor,Takeaway
+CAF0148,2026-07-13,13:27,Milkshake,Beverage,1,100,100,UPI,Staff,Takeaway
+CAF0149,2026-10-15,09:05,Veg Puff,Food,1,30,30,UPI,Student,Takeaway
+CAF0150,2026-09-10,16:21,Chicken Sandwich,Food,1,120,120,Card,Student,Takeaway
+CAF0151,2026-10-01,08:18,Milkshake,Beverage,3,100,300,Card,Staff,Takeaway
+CAF0152,2026-07-20,18:30,Chicken Burger,Food,1,130,130,Cash,Student,Takeaway
+CAF0153,2026-09-12,11:51,Coffee,Beverage,2,30,60,UPI,Student,Takeaway
+CAF0154,2026-10-06,12:58,Veg Burger,Food,1,90,90,UPI,Staff,Dine-in
+CAF0155,2026-08-21,09:09,Veg Burger,Food,2,90,180,Card,Student,Dine-in
+CAF0156,2026-08-13,10:23,Samosa,Food,1,25,25,UPI,Staff,Dine-in
+CAF0157,2026-09-18,08:43,Veg Burger,Food,1,90,90,Cash,Staff,Takeaway
+CAF0158,2026-08-23,12:13,Mineral Water,Beverage,2,20,40,Card,Student,Takeaway
+CAF0159,2026-09-25,17:31,Coffee,Beverage,1,30,30,Card,Staff,Dine-in
+CAF0160,2026-07-08,08:13,Samosa,Food,4,25,100,UPI,Faculty,Dine-in
+CAF0161,2026-07-01,15:47,Fresh Lime Soda,Beverage,1,50,50,UPI,Faculty,Dine-in
+CAF0162,2026-10-15,18:51,Lemon Juice,Beverage,1,40,40,UPI,Student,Takeaway
+CAF0163,2026-10-26,09:55,Samosa,Food,1,25,25,UPI,Visitor,Takeaway
+CAF0164,2026-07-03,13:10,Fresh Lime Soda,Beverage,1,50,50,Card,Visitor,Takeaway
+CAF0165,2026-08-01,14:37,Samosa,Food,3,25,75,UPI,Student,Takeaway
+CAF0166,2026-10-08,10:04,Mango Shake,Beverage,1,90,90,Card,Student,Dine-in
+CAF0167,2026-10-13,18:52,Mango Shake,Beverage,2,90,180,Cash,Faculty,Dine-in
+CAF0168,2026-09-16,10:48,Veg Pizza,Food,1,140,140,Card,Student,Dine-in
+CAF0169,2026-10-06,17:28,Mineral Water,Beverage,2,20,40,Card,Staff,Takeaway
+CAF0170,2026-08-26,18:19,Veg Puff,Food,1,30,30,UPI,Student,Takeaway
+CAF0171,2026-07-05,08:23,Veg Pizza,Food,1,140,140,UPI,Student,Dine-in
+CAF0172,2026-10-10,19:57,Mineral Water,Beverage,2,20,40,Cash,Visitor,Dine-in
+CAF0173,2026-07-08,15:06,Mineral Water,Beverage,1,20,20,UPI,Student,Dine-in
+CAF0174,2026-08-26,16:33,French Fries,Food,2,80,160,Card,Faculty,Takeaway
+CAF0175,2026-10-08,13:43,Fresh Lime Soda,Beverage,1,50,50,Card,Student,Takeaway
+CAF0176,2026-09-25,14:18,Pasta,Food,1,130,130,UPI,Faculty,Takeaway
+CAF0177,2026-10-26,13:19,Chicken Burger,Food,2,130,260,Card,Visitor,Dine-in
+CAF0178,2026-09-21,13:52,Veg Pizza,Food,2,140,280,Cash,Student,Takeaway
+CAF0179,2026-07-24,11:21,Tea,Beverage,1,15,15,UPI,Faculty,Dine-in
+CAF0180,2026-10-17,09:32,Veg Burger,Food,1,90,90,Card,Student,Takeaway
+CAF0181,2026-07-21,10:53,Chicken Burger,Food,1,130,130,Card,Faculty,Takeaway
+CAF0182,2026-10-01,11:28,Samosa,Food,1,25,25,Card,Staff,Takeaway
+CAF0183,2026-10-12,15:57,Chicken Sandwich,Food,1,120,120,Cash,Staff,Takeaway
+CAF0184,2026-09-03,16:26,Fresh Lime Soda,Beverage,2,50,100,Cash,Faculty,Dine-in
+CAF0185,2026-10-20,13:35,Tea,Beverage,2,15,30,Cash,Student,Takeaway
+CAF0186,2026-10-24,16:09,Veg Burger,Food,1,90,90,UPI,Student,Dine-in
+CAF0187,2026-08-23,08:25,Mango Shake,Beverage,3,90,270,Card,Staff,Dine-in
+CAF0188,2026-07-04,13:59,Coffee,Beverage,1,30,30,Cash,Staff,Dine-in
+CAF0189,2026-10-15,15:44,Veg Sandwich,Food,1,70,70,Cash,Visitor,Takeaway
+CAF0190,2026-07-28,10:35,Paneer Wrap,Food,1,110,110,Card,Visitor,Dine-in
+CAF0191,2026-07-07,11:26,Lemon Juice,Beverage,1,40,40,Card,Visitor,Dine-in
+CAF0192,2026-07-03,18:32,Veg Puff,Food,2,30,60,Card,Faculty,Dine-in
+CAF0193,2026-08-15,11:36,Milkshake,Beverage,1,100,100,UPI,Faculty,Dine-in
+CAF0194,2026-09-08,16:50,Coffee,Beverage,4,30,120,Card,Student,Takeaway
+CAF0195,2026-08-17,12:47,Tea,Beverage,2,15,30,Cash,Staff,Dine-in
+CAF0196,2026-09-19,09:49,Lemon Juice,Beverage,2,40,80,Card,Staff,Dine-in
+CAF0197,2026-10-13,18:11,Pasta,Food,1,130,130,Card,Visitor,
+CAF0198,2026-10-08,15:02,Veg Burger,Food,1,90,90,UPI,Faculty,Dine-in
+CAF0199,2026-08-09,16:25,Veg Sandwich,Food,1,70,70,Card,Visitor,Takeaway
+CAF0200,2026-10-19,08:55,French Fries,Food,1,80,80,Card,Staff,Takeaway
+CAF0201,2026-08-21,19:28,Pasta,Food,1,130,130,UPI,Staff,Dine-in
+CAF0202,2026-10-11,16:17,Mineral Water,Beverage,1,20,20,Cash,Visitor,Dine-in
+CAF0203,2026-08-11,09:05,Cold Coffee,Beverage,1,80,80,UPI,Staff,Takeaway
+CAF0204,2026-08-26,13:28,Milkshake,Beverage,1,100,100,Cash,Staff,Takeaway
+CAF0205,2026-09-20,14:23,Tea,Beverage,1,15,15,Card,Faculty,Dine-in
+CAF0206,2026-08-26,08:08,Chicken Burger,Food,2,130,260,Cash,Faculty,Takeaway
+CAF0207,2026-07-05,17:09,Milkshake,Beverage,3,100,300,Card,Visitor,Takeaway
+CAF0208,2026-09-12,10:33,Mineral Water,Beverage,2,20,40,UPI,Visitor,Takeaway
+CAF0209,2026-07-04,19:11,Lemon Juice,Beverage,4,40,160,UPI,Visitor,Dine-in
+CAF0210,2026-07-28,17:18,Fresh Lime Soda,Beverage,2,50,100,Card,Visitor,Dine-in
+CAF0211,2026-08-27,10:57,Veg Burger,Food,3,90,270,Card,Visitor,Dine-in
+CAF0212,2026-09-09,16:18,Mango Shake,Beverage,2,90,180,UPI,Faculty,Dine-in
+CAF0213,2026-07-26,10:15,Lemon Juice,Beverage,1,40,40,UPI,Student,Takeaway
+CAF0214,2026-09-09,10:39,Mineral Water,Beverage,2,20,40,Cash,Student,Takeaway
+CAF0215,2026-10-07,14:52,Mineral Water,Beverage,1,20,20,Card,Student,Dine-in
+CAF0216,2026-09-26,16:22,Coffee,Beverage,1,30,30,Cash,Faculty,Dine-in
+CAF0217,2026-09-05,10:19,Tea,Beverage,3,15,45,Cash,Faculty,Takeaway
+CAF0218,2026-09-05,12:54,Pasta,Food,3,130,390,Cash,Staff,Dine-in
+CAF0219,2026-09-17,16:05,Cold Coffee,Beverage,2,80,160,Card,Faculty,Dine-in
+CAF0220,2026-09-16,13:53,Chicken Burger,Food,2,130,260,Card,Student,Dine-in
+CAF0221,2026-10-07,17:16,Veg Sandwich,Food,3,70,210,Card,Faculty,Takeaway
+CAF0222,2026-09-08,12:41,Veg Puff,Food,3,30,90,UPI,Visitor,Dine-in
+CAF0223,2026-09-27,08:10,Fresh Lime Soda,Beverage,1,50,50,UPI,Visitor,Takeaway
+CAF0224,2026-07-19,13:55,Lemon Juice,Beverage,1,40,40,Card,Staff,Takeaway
+CAF0225,2026-09-04,16:06,Cold Coffee,Beverage,2,80,160,UPI,Faculty,Takeaway
+CAF0226,2026-07-19,09:03,Veg Pizza,Food,1,140,140,UPI,Visitor,Takeaway
+CAF0227,2026-10-28,17:46,Veg Burger,Food,2,90,180,UPI,Faculty,Dine-in
+CAF0228,2026-08-09,15:01,Mineral Water,Beverage,1,20,20,Cash,Visitor,Takeaway
+CAF0229,2026-07-07,08:18,French Fries,Food,2,80,160,UPI,Visitor,Takeaway
+CAF0230,2026-10-21,12:46,Paneer Wrap,Food,1,110,110,UPI,Visitor,Takeaway
+CAF0231,2026-09-10,11:23,Samosa,Food,1,25,25,Card,Staff,Dine-in
+CAF0232,2026-08-05,17:43,Mineral Water,Beverage,2,20,40,Card,Student,Dine-in
+CAF0233,2026-08-13,16:23,Samosa,Food,1,25,25,Cash,Faculty,Takeaway
+CAF0234,2026-09-30,13:51,Veg Sandwich,Food,1,70,70,UPI,Visitor,Dine-in
+CAF0235,2026-08-10,10:25,Pasta,Food,3,130,390,Card,Staff,Takeaway
+CAF0236,2026-07-03,13:21,Fresh Lime Soda,Beverage,1,50,50,Card,Student,Takeaway
+CAF0237,2026-08-03,18:50,Tea,Beverage,2,15,30,Card,Faculty,Dine-in
+CAF0238,2026-10-01,17:49,Cold Coffee,Beverage,1,80,80,UPI,Faculty,Dine-in
+CAF0239,2026-07-15,11:01,Chicken Burger,Food,3,130,390,UPI,Staff,Takeaway
+CAF0240,2026-08-22,16:49,Samosa,Food,2,25,50,Card,Visitor,Dine-in
+CAF0241,2026-08-11,18:30,Chicken Sandwich,Food,1,120,120,Card,Visitor,Takeaway
+CAF0242,2026-08-13,16:22,Veg Puff,Food,3,30,90,Card,Staff,Takeaway
+CAF0243,2026-08-08,11:19,French Fries,Food,1,80,80,UPI,Faculty,Takeaway
+CAF0244,2026-10-28,19:17,Mineral Water,Beverage,1,20,20,UPI,Student,Takeaway
+CAF0245,2026-10-11,10:18,Mango Shake,Beverage,4,90,360,Cash,Staff,Dine-in
+CAF0246,2026-10-04,15:13,Mineral Water,Beverage,2,20,40,Cash,Staff,Takeaway
+CAF0247,2026-09-14,11:15,Paneer Wrap,Food,2,110,220,Cash,Faculty,Dine-in
+CAF0248,2026-09-30,15:06,Paneer Wrap,Food,1,110,110,Card,Faculty,Dine-in
+CAF0249,2026-10-21,15:30,Samosa,Food,2,25,50,Card,Faculty,Takeaway
+CAF0250,2026-10-25,09:41,Fresh Lime Soda,Beverage,2,50,100,Card,Faculty,Dine-in
+CAF0251,2026-07-23,08:53,Samosa,Food,3,25,75,UPI,Visitor,Dine-in
+CAF0252,2026-09-11,17:06,Tea,Beverage,1,15,15,UPI,Staff,Takeaway
+CAF0253,2026-08-29,12:12,Cold Coffee,Beverage,3,80,240,Cash,Staff,Dine-in
+CAF0254,2026-07-02,19:21,Fresh Lime Soda,Beverage,2,50,100,UPI,Faculty,Dine-in
+CAF0255,2026-07-12,14:42,Milkshake,Beverage,1,100,100,Cash,Faculty,Dine-in
+CAF0256,2026-07-01,12:24,Mango Shake,Beverage,3,90,270,Cash,Visitor,Takeaway
+CAF0257,2026-09-12,08:16,Fresh Lime Soda,Beverage,2,50,100,Card,Staff,Dine-in
+CAF0258,2026-07-21,14:43,Paneer Wrap,Food,1,110,110,Card,Staff,Dine-in
+CAF0259,2026-07-29,10:30,Mango Shake,Beverage,2,90,180,Cash,Visitor,Takeaway
+CAF0260,2026-10-11,18:52,Mineral Water,Beverage,2,20,40,Cash,Faculty,Dine-in
+CAF0261,2026-09-11,09:03,Mango Shake,Beverage,1,90,90,Card,Faculty,Dine-in
+CAF0262,2026-08-26,09:43,Pasta,Food,3,130,390,Cash,Visitor,Dine-in
+CAF0263,2026-09-04,14:29,Tea,Beverage,1,15,15,Card,Student,Takeaway
+CAF0264,2026-10-13,08:47,Tea,Beverage,1,15,15,Cash,Student,Dine-in
+CAF0265,2026-09-08,08:59,Mango Shake,Beverage,2,90,180,Cash,Visitor,Dine-in
+CAF0266,2026-07-18,18:46,Milkshake,Beverage,1,100,100,Card,Visitor,Takeaway
+CAF0267,2026-10-25,14:24,Mineral Water,Beverage,3,20,60,Cash,Faculty,Takeaway
+CAF0268,2026-08-20,16:08,Veg Burger,Food,4,90,360,Card,Faculty,Dine-in
+CAF0269,2026-10-01,16:27,Veg Pizza,Food,1,140,140,Card,Visitor,Dine-in
+CAF0270,2026-08-05,11:59,Veg Puff,Food,1,30,30,Card,Student,Dine-in
+CAF0271,2026-07-09,09:38,Tea,Beverage,1,15,15,Cash,Visitor,Dine-in
+CAF0272,2026-07-30,16:13,Veg Sandwich,Food,1,70,70,Cash,Faculty,Takeaway
+CAF0273,2026-09-15,18:52,Chicken Burger,Food,1,130,130,UPI,Faculty,Takeaway
+CAF0274,2026-08-08,12:03,Chicken Sandwich,Food,1,120,120,Card,Faculty,Takeaway
+CAF0275,2026-10-29,18:42,Tea,Beverage,4,15,60,UPI,Staff,Takeaway
+CAF0276,2026-07-24,16:30,Cold Coffee,Beverage,1,80,80,Cash,Faculty,Takeaway
+CAF0277,2026-09-10,14:26,Veg Puff,Food,3,30,90,Card,Faculty,Takeaway
+CAF0278,2026-09-21,09:59,Veg Pizza,Food,1,140,140,UPI,Staff,Dine-in
+CAF0279,2026-09-25,17:38,Veg Sandwich,Food,1,70,70,Cash,Student,Dine-in
+CAF0280,2026-10-25,13:19,Veg Puff,Food,1,30,30,Cash,Faculty,Dine-in
+CAF0281,2026-09-28,17:45,Veg Puff,Food,3,30,90,Cash,Visitor,Dine-in
+CAF0282,2026-09-07,18:22,Fresh Lime Soda,Beverage,1,50,50,UPI,Staff,Takeaway
+CAF0283,2026-10-01,15:48,Mineral Water,Beverage,1,20,20,UPI,Faculty,Takeaway
+CAF0284,2026-10-19,11:47,Milkshake,Beverage,1,100,100,Cash,Student,Takeaway
+CAF0285,2026-08-12,11:24,Fresh Lime Soda,Beverage,1,50,50,Card,Faculty,Takeaway
+CAF0286,2026-09-01,19:41,Fresh Lime Soda,Beverage,2,50,100,Card,Visitor,Takeaway
+CAF0287,2026-10-01,16:31,Pasta,Food,1,130,130,Cash,Student,Dine-in
+CAF0288,2026-08-22,10:53,Veg Sandwich,Food,2,70,140,Card,Faculty,Dine-in
+CAF0289,2026-08-28,13:03,Veg Sandwich,Food,1,70,70,Card,Visitor,Takeaway
+CAF0290,2026-08-22,08:01,Veg Sandwich,Food,1,70,70,Card,Staff,Takeaway
+CAF0291,2026-09-25,14:51,Chicken Sandwich,Food,2,120,240,Cash,Student,Dine-in
+CAF0292,2026-09-06,12:52,French Fries,Food,1,80,80,UPI,Staff,Takeaway
+CAF0293,2026-08-28,17:15,Pasta,Food,4,130,520,Card,Faculty,Takeaway
+CAF0294,2026-08-18,14:35,Veg Sandwich,Food,1,70,70,UPI,Student,Dine-in
+CAF0295,2026-08-25,18:50,Paneer Wrap,Food,1,110,110,UPI,Student,Dine-in
+CAF0296,2026-09-27,17:30,French Fries,Food,3,80,240,UPI,Student,Dine-in
+CAF0297,2026-10-17,13:01,Tea,Beverage,1,15,15,Cash,Faculty,Takeaway
+CAF0298,2026-07-31,17:53,Veg Pizza,Food,1,140,140,UPI,Staff,Takeaway
+CAF0299,2026-08-14,08:06,Paneer Wrap,Food,1,110,110,UPI,Faculty,Dine-in
+CAF0300,2026-08-11,08:40,Milkshake,Beverage,4,100,400,UPI,Visitor,Takeaway
+CAF0025,2026-09-21,09:03,Tea,Beverage,2,15,30,UPI,Staff,Dine-in
+CAF0112,2026-10-18,14:02,Chicken Burger,Food,1,130,130,UPI,Visitor,Takeaway
+CAF0209,2026-07-04,19:11,Lemon Juice,Beverage,4,40,160,UPI,Visitor,Dine-in
